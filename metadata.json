@@ -1,0 +1,6 @@
+{
+  "name": "Taskflow",
+  "description": "Minimal, responsive Todo Management application with full CRUD functionality, search, filtering, and persistent SQLite storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
